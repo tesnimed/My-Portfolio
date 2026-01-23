@@ -27,7 +27,9 @@
     <header>
       <nav class="container">
         <a href="#" class="logo"><img src="imgs/logo1.png" alt="logo" /></a>
-        <div class="links">
+        <div class="links" id="links">
+          <span class="close_menu" onclick="Open_Close_Menu()"><i class="fa-solid fa-xmark"></i></span>
+          <a href="#" class="logo"><img src="imgs/logo1.png" alt=""></a>
           <a href="#">Home</a>
           <a href="#">About</a>
           <a href="#">Services</a>
@@ -38,6 +40,7 @@
           <a href="#"><i class="fa-brands fa-facebook"></i></a>
           <a href="#"><i class="fa-brands fa-twitter"></i></a>
           <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <span class="icon_menu" onclick="Open_Close_Menu()"><i class="fa-solid fa-bars"></i></span>
         </div>
       </nav>
     </header>
@@ -211,15 +214,15 @@
             </div>
         </div>
 
-        <form action="">
+        <form method="post" action="https://api.sheetmonkey.io/form/s76LzcoWx6AvvGfm5kGdqV">
           <div class="inpts_form">
-            <input type="text" placeholder="Full Name">
-            <input type="text" placeholder="Email">
-            <input type="text" placeholder="Mobile Number">
-            <input type="text" placeholder="Subject">
-            <textarea name="" id="" rows="10" placeholder="Your Message Here ..."></textarea>
+            <input type="text" placeholder="Full Name" name="Name" required>
+            <input type="text" placeholder="Email" name="Email" required>
+            <input type="text" placeholder="Mobile Number" name="Phone">
+            <input type="text" placeholder="Subject" name="Subject">
+            <textarea name="Message" id="" rows="10" placeholder="Your Message Here ..."></textarea>
           </div>
-          <button class="btn">Send Message</button>
+          <button type="submit" class="btn">Send Message</button>
         </form>
       </div>
     </section>
